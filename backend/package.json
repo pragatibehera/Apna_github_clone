@@ -1,0 +1,17 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Pragati Behera",
+  "license": "ISC",
+  "description": "GIT CLONE",
+  "dependencies": {
+    "uuid": "^13.0.0",
+    "yargs": "^18.0.0"
+  },
+  "type": "module"
+}
